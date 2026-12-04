@@ -1,0 +1,58 @@
+# Dependencies
+node_modules/
+
+# Production build outputs
+dist/
+dist-ssr/
+*.local
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Editor / IDE & OS files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Original Stitch exports & design system doc
+krishilink_bd_design_system.md
+ai_crop_scanner/
+b2b_bulk_checkout/
+bn_1/
+bn_2/
+bn_3/
+bn_4/
+bn_5/
+bn_6/
+bn_7/
+direct_b2b_market/
+en_ai_crop_scanner/
+en_b2b_wholesale_hub/
+en_farmer_dashboard/
+en_hub_operator/
+en_ngo_credit_portal/
+en_public_landing/
+en_role_login/
+farmer_digital_passbook/
+grading_collection_hub/
+home/
+login_role_selection/
+ngo_microfinance_portal/
